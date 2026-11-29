@@ -1,3 +1,3 @@
-# Software
+# Hardware
 
-The Phase I report describes the intended ESP32 data-acquisition and Python-based signal-processing / machine-learning workflow. A complete, runnable source-code implementation is not included in the supplied report. Add actual firmware, analysis scripts, and model code here when available; do not represent planned functionality as completed implementation.
+`experimental_setup.png` is extracted from Figure 5.1 of the supplied Phase I report. The report describes the ultrasonic transmitter / receiver arrangement, soil sample, oscilloscope, LM358 signal-conditioning stage, ESP32 data acquisition, and DS18B20 temperature measurement.
